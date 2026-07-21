@@ -1,0 +1,10 @@
+{
+  "name": "handoffs-lab-sample-app",
+  "version": "1.0.0",
+  "description": "Tiny cart module used to practice Copilot handoffs.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
