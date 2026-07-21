@@ -30,7 +30,7 @@ structured, multi-step workflows instead of copy-pasting between chats.
 
 | Requirement | Notes |
 | --- | --- |
-| VS Code | 1.128+ (custom agents + handoffs support) |
+| VS Code | 1.106+ (custom agents + handoffs support) |
 | GitHub Copilot | Signed in, with Agent mode enabled |
 | Node.js | 18+ (only to run the sample app's tests) |
 | A Copilot plan | Handoffs consume billable tokens/AI credits under UBB — see [UBB impact](docs/ubb-impact.md) |

@@ -7,7 +7,7 @@ handoffs:
     agent: implementer
     prompt: Implement the plan you produced above, one step at a time. Keep changes minimal and focused.
     send: false
-      model: GPT-5.3-Codex (copilot)
+    model: GPT-5.3-Codex (copilot)
 ---
 
 # Planner agent
