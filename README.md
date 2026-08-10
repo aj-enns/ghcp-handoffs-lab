@@ -23,6 +23,7 @@ structured, multi-step workflows instead of copy-pasting between chats.
 3. How to chain agents into review-gated workflows.
 4. **When to use handoffs — and when to avoid them.**
 5. The **usage-based billing (UBB) impact** of chaining agents.
+6. How to switch into a read-only post-build design critique mode.
 
 ---
 
@@ -54,11 +55,13 @@ ghcp-handoffs-lab/
 │  ├─ implementer.agent.md
 │  ├─ reviewer.agent.md
 │  ├─ test-author.agent.md
-│  └─ test-fixer.agent.md
+│  ├─ test-fixer.agent.md
+│  └─ design-critic.agent.md
 ├─ labs/
 │  ├─ lab-01-first-handoff.md    ← Plan → Implement
 │  ├─ lab-02-review-gate.md      ← Plan → Implement → Review
-│  └─ lab-03-tdd-handoff.md      ← Failing tests → Passing tests
+│  ├─ lab-03-tdd-handoff.md      ← Failing tests → Passing tests
+│  └─ lab-04-design-critique.md  ← Build → Critique → Approve → Revise
 └─ sample-app/                   ← a tiny cart module to practice on
    ├─ package.json
    ├─ src/cart.js
@@ -93,8 +96,10 @@ Yes, this lab now wires different models to different handoff steps.
 | --- | --- |
 | `planner` -> `implementer` | `GPT-5.3-Codex (copilot)` |
 | `implementer` -> `reviewer` | `GPT-5.2 (copilot)` |
+| `implementer` -> `design-critic` | `GPT-5.2 (copilot)` |
 | `implementer` -> `planner` | `GPT-5.3-Codex (copilot)` |
 | `reviewer` -> `implementer` | `GPT-5.3-Codex (copilot)` |
+| `design-critic` -> `implementer` | `GPT-5.3-Codex (copilot)` |
 | `test-author` -> `test-fixer` | `GPT-5.3-Codex (copilot)` |
 | `test-fixer` -> `reviewer` | `GPT-5.2 (copilot)` |
 
@@ -105,6 +110,7 @@ Where this is configured:
 - `.github/agents/reviewer.agent.md`
 - `.github/agents/test-author.agent.md`
 - `.github/agents/test-fixer.agent.md`
+- `.github/agents/design-critic.agent.md`
 
 If your org/plan exposes different model names, keep the same pattern and swap
 the `model:` values.
@@ -118,6 +124,7 @@ the `model:` values.
 | [01](labs/lab-01-first-handoff.md) | Plan → Implement | Author your first handoff |
 | [02](labs/lab-02-review-gate.md) | Plan → Implement → Review | Chain a review gate |
 | [03](labs/lab-03-tdd-handoff.md) | Failing tests → Passing tests | TDD via handoff, control cost |
+| [04](labs/lab-04-design-critique.md) | Build → Critique → Approve → Revise | Switch modes for post-build design critique |
 
 ---
 

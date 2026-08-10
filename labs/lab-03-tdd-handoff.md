@@ -85,3 +85,5 @@ You've built three handoff workflows and practiced the trade-offs. Revisit:
   their keep.
 - [docs/ubb-impact.md](../docs/ubb-impact.md) — ship workflows that are
   cost-aware by default.
+
+Next: [Lab 04 — Post-Build Design Critique](lab-04-design-critique.md)
